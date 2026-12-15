@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1765-map-of-highest-peak](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/1765-map-of-highest-peak) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2353-design-a-food-rating-system](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/2353-design-a-food-rating-system) |
+| [2563-count-the-number-of-fair-pairs](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/2563-count-the-number-of-fair-pairs) |
 | [2568-minimum-impossible-or](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/2568-minimum-impossible-or) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [3028-ant-on-the-boundary](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/3028-ant-on-the-boundary) |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0528-random-pick-with-weight](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0528-random-pick-with-weight) |
 | [1146-snapshot-array](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/1146-snapshot-array) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
+| [2563-count-the-number-of-fair-pairs](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/2563-count-the-number-of-fair-pairs) |
 | [3152-special-array-ii](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/3152-special-array-ii) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/3534-path-existence-queries-in-a-graph-ii) |
@@ -80,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1288-remove-covered-intervals](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/1288-remove-covered-intervals) |
 | [1331-rank-transform-of-an-array](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/1331-rank-transform-of-an-array) |
 | [1686-stone-game-vi](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/1686-stone-game-vi) |
+| [2563-count-the-number-of-fair-pairs](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/2563-count-the-number-of-fair-pairs) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/4014-minimum-total-price-after-applying-discounts) |
@@ -133,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0018-4sum) |
+| [2563-count-the-number-of-fair-pairs](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/2563-count-the-number-of-fair-pairs) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/4014-minimum-total-price-after-applying-discounts) |
 ## Dynamic Programming
