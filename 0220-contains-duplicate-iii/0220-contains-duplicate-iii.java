@@ -1,19 +1,22 @@
 class Solution {
     public boolean containsNearbyAlmostDuplicate(int[] nums, int indexDiff, int valueDiff) {
         int n = nums.length;
+        int w = valueDiff+1;
         int left = 0;
-        TreeMap<Integer,Integer> map = new TreeMap<>();
+        HashMap<Integer,Integer> map = new HashMap<>();
         for(int i=0;i<n;i++){
-            int target = nums[i]-valueDiff;
-            Integer ceiling = map.ceilingKey(target);
-            if(ceiling!=null&&ceiling<=nums[i]+valueDiff){
+            int bucketid = nums[i]>=0?nums[i]/w:((nums[i]+1)/w)-1;
+
+            if(map.containsKey(bucketid)||
+            (map.containsKey(bucketid-1)&&nums[i]-map.get(bucketid-1)<=valueDiff)||
+             (map.containsKey(bucketid+1)&&map.get(bucketid+1)-nums[i]<=valueDiff)
+            ){
                 return true;
             }
-            map.put(nums[i],map.getOrDefault(nums[i],0)+1);
+            map.put(bucketid,nums[i]);
             if(i-left>=indexDiff){
-                int freq = map.get(nums[left]);
-                if(freq==1) map.remove(nums[left]);
-                else map.put(nums[left],freq-1);
+                int bi = nums[left]>=0?nums[left]/w:((nums[left]+1)/w)-1;
+                map.remove(bi);
                 left++;
             }
         }
