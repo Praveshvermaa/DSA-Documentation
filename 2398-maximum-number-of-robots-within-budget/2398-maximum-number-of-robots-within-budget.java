@@ -11,8 +11,8 @@ class Solution {
             }
             dq.offerLast(i);
             costsum+= runningCosts[i];
-            while(dq.peekFirst()<left) dq.pollFirst();
-            while(!dq.isEmpty()&&(chargeTimes[dq.peekFirst()]+(i-left+1)*costsum)>budget){
+          //  while(dq.peekFirst()<left) dq.pollFirst();
+            if((chargeTimes[dq.peekFirst()]+(i-left+1)*costsum)>budget){
                 costsum-=runningCosts[left++];
                 if(dq.peekFirst()<left){
                     dq.pollFirst();
