@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0528-random-pick-with-weight](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0528-random-pick-with-weight) |
 | [0877-stone-game](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0877-stone-game) |
+| [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
 | [1002-find-common-characters](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/1002-find-common-characters) |
 | [1146-snapshot-array](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/1146-snapshot-array) |
 | [1288-remove-covered-intervals](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/1288-remove-covered-intervals) |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0528-random-pick-with-weight](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0528-random-pick-with-weight) |
+| [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
 | [1685-sum-of-absolute-differences-in-a-sorted-array](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/1685-sum-of-absolute-differences-in-a-sorted-array) |
 | [2398-maximum-number-of-robots-within-budget](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/2398-maximum-number-of-robots-within-budget) |
 | [3028-ant-on-the-boundary](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/3028-ant-on-the-boundary) |
@@ -170,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
 | [2568-minimum-impossible-or](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/2568-minimum-impossible-or) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/3513-number-of-unique-xor-triplets-i) |
@@ -256,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0220-contains-duplicate-iii](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0220-contains-duplicate-iii) |
+| [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [2398-maximum-number-of-robots-within-budget](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/2398-maximum-number-of-robots-within-budget) |
 ## Linked List
@@ -277,9 +281,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Queue
 |  |
 | ------- |
+| [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
 | [2398-maximum-number-of-robots-within-budget](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/2398-maximum-number-of-robots-within-budget) |
 ## Monotonic Queue
 |  |
 | ------- |
 | [2398-maximum-number-of-robots-within-budget](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/2398-maximum-number-of-robots-within-budget) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
 <!---LeetCode Topics End-->
