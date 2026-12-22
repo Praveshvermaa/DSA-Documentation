@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0068-text-justification](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0068-text-justification) |
 | [0220-contains-duplicate-iii](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0220-contains-duplicate-iii) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
+| [0472-concatenated-words](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0472-concatenated-words) |
 | [0528-random-pick-with-weight](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0528-random-pick-with-weight) |
 | [0710-random-pick-with-blacklist](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0710-random-pick-with-blacklist) |
 | [0877-stone-game](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0877-stone-game) |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0220-contains-duplicate-iii](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0220-contains-duplicate-iii) |
 | [0451-sort-characters-by-frequency](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0451-sort-characters-by-frequency) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
+| [0472-concatenated-words](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0472-concatenated-words) |
 | [0710-random-pick-with-blacklist](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0710-random-pick-with-blacklist) |
 | [1288-remove-covered-intervals](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/1288-remove-covered-intervals) |
 | [1331-rank-transform-of-an-array](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/1331-rank-transform-of-an-array) |
@@ -132,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0068-text-justification](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0068-text-justification) |
 | [0451-sort-characters-by-frequency](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0451-sort-characters-by-frequency) |
+| [0472-concatenated-words](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0472-concatenated-words) |
 | [1002-find-common-characters](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/1002-find-common-characters) |
 | [2353-design-a-food-rating-system](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/2353-design-a-food-rating-system) |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/3121-count-the-number-of-special-characters-ii) |
@@ -162,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0005-longest-palindromic-substring) |
+| [0472-concatenated-words](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0472-concatenated-words) |
 | [0877-stone-game](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0877-stone-game) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [3192-minimum-operations-to-make-binary-array-elements-equal-to-one-ii](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/3192-minimum-operations-to-make-binary-array-elements-equal-to-one-ii) |
@@ -186,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0472-concatenated-words](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0472-concatenated-words) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [2685-count-the-number-of-complete-components](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/2685-count-the-number-of-complete-components) |
 ## Breadth-First Search
@@ -255,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0014-longest-common-prefix) |
+| [0472-concatenated-words](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0472-concatenated-words) |
 ## Manacher
 |  |
 | ------- |
