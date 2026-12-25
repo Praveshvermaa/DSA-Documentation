@@ -13,19 +13,20 @@ class Solution {
         PriorityQueue<ListNode> pq= new PriorityQueue<>((a,b)->Integer.compare(a.val,b.val));
         for(int i=0;i<lists.length;i++){
             ListNode temp= lists[i];
-            while(temp!=null){
-                pq.offer(temp);
-                ListNode med = temp.next;
-                temp.next = null;
-                temp = med;
-            }
+            if(temp!=null) pq.offer(temp);
         }
         ListNode head = new ListNode(-1);
         ListNode curr = head;
 
         while(!pq.isEmpty()){
-            curr.next = pq.poll();
+            ListNode min = pq.poll();
+            ListNode next = min.next;
+            min.next = null;
+            curr.next = min;
             curr = curr.next;
+            if(next!=null){
+                pq.offer(next);
+            }
         }
         return head.next;
     }
