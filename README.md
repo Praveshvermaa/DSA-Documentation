@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0472-concatenated-words](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0472-concatenated-words) |
 | [0528-random-pick-with-weight](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0528-random-pick-with-weight) |
+| [0692-top-k-frequent-words](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0692-top-k-frequent-words) |
 | [0710-random-pick-with-blacklist](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0710-random-pick-with-blacklist) |
 | [0877-stone-game](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0877-stone-game) |
 | [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0451-sort-characters-by-frequency) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0472-concatenated-words](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0472-concatenated-words) |
+| [0692-top-k-frequent-words](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0692-top-k-frequent-words) |
 | [0710-random-pick-with-blacklist](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0710-random-pick-with-blacklist) |
 | [1288-remove-covered-intervals](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/1288-remove-covered-intervals) |
 | [1331-rank-transform-of-an-array](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/1331-rank-transform-of-an-array) |
@@ -112,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0036-valid-sudoku) |
 | [0139-word-break](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0139-word-break) |
 | [0451-sort-characters-by-frequency](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0451-sort-characters-by-frequency) |
+| [0692-top-k-frequent-words](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0692-top-k-frequent-words) |
 | [0710-random-pick-with-blacklist](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0710-random-pick-with-blacklist) |
 | [1002-find-common-characters](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/1002-find-common-characters) |
 | [1146-snapshot-array](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/1146-snapshot-array) |
@@ -138,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0139-word-break) |
 | [0451-sort-characters-by-frequency](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0451-sort-characters-by-frequency) |
 | [0472-concatenated-words](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0472-concatenated-words) |
+| [0692-top-k-frequent-words](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0692-top-k-frequent-words) |
 | [1002-find-common-characters](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/1002-find-common-characters) |
 | [2353-design-a-food-rating-system](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/2353-design-a-food-rating-system) |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/3121-count-the-number-of-special-characters-ii) |
@@ -222,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0023-merge-k-sorted-lists) |
 | [0451-sort-characters-by-frequency](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0451-sort-characters-by-frequency) |
+| [0692-top-k-frequent-words](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0692-top-k-frequent-words) |
 | [1686-stone-game-vi](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/1686-stone-game-vi) |
 | [2353-design-a-food-rating-system](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/2353-design-a-food-rating-system) |
 | [2398-maximum-number-of-robots-within-budget](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/2398-maximum-number-of-robots-within-budget) |
@@ -245,10 +250,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0220-contains-duplicate-iii](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0220-contains-duplicate-iii) |
 | [0451-sort-characters-by-frequency](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0451-sort-characters-by-frequency) |
+| [0692-top-k-frequent-words](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0692-top-k-frequent-words) |
 ## Counting
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0451-sort-characters-by-frequency) |
+| [0692-top-k-frequent-words](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0692-top-k-frequent-words) |
 ## Counting Sort
 |  |
 | ------- |
@@ -267,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0014-longest-common-prefix) |
 | [0139-word-break](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0139-word-break) |
 | [0472-concatenated-words](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0472-concatenated-words) |
+| [0692-top-k-frequent-words](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0692-top-k-frequent-words) |
 ## Manacher
 |  |
 | ------- |
