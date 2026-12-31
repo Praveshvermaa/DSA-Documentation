@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1686-stone-game-vi](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/1686-stone-game-vi) |
 | [1701-average-waiting-time](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/1701-average-waiting-time) |
 | [1765-map-of-highest-peak](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/1765-map-of-highest-peak) |
+| [1851-minimum-interval-to-include-each-query](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/1851-minimum-interval-to-include-each-query) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2353-design-a-food-rating-system](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/2353-design-a-food-rating-system) |
 | [2398-maximum-number-of-robots-within-budget](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/2398-maximum-number-of-robots-within-budget) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0710-random-pick-with-blacklist](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0710-random-pick-with-blacklist) |
 | [1146-snapshot-array](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/1146-snapshot-array) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
+| [1851-minimum-interval-to-include-each-query](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/1851-minimum-interval-to-include-each-query) |
 | [2398-maximum-number-of-robots-within-budget](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/2398-maximum-number-of-robots-within-budget) |
 | [2563-count-the-number-of-fair-pairs](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/2563-count-the-number-of-fair-pairs) |
 | [3152-special-array-ii](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/3152-special-array-ii) |
@@ -102,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1288-remove-covered-intervals](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/1288-remove-covered-intervals) |
 | [1331-rank-transform-of-an-array](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/1331-rank-transform-of-an-array) |
 | [1686-stone-game-vi](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/1686-stone-game-vi) |
+| [1851-minimum-interval-to-include-each-query](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/1851-minimum-interval-to-include-each-query) |
 | [2563-count-the-number-of-fair-pairs](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/2563-count-the-number-of-fair-pairs) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/3534-path-existence-queries-in-a-graph-ii) |
@@ -228,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0451-sort-characters-by-frequency) |
 | [0692-top-k-frequent-words](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0692-top-k-frequent-words) |
 | [1686-stone-game-vi](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/1686-stone-game-vi) |
+| [1851-minimum-interval-to-include-each-query](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/1851-minimum-interval-to-include-each-query) |
 | [2353-design-a-food-rating-system](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/2353-design-a-food-rating-system) |
 | [2398-maximum-number-of-robots-within-budget](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/2398-maximum-number-of-robots-within-budget) |
 ## Ordered Set
@@ -335,4 +339,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/0023-merge-k-sorted-lists) |
+## Sweep Line
+|  |
+| ------- |
+| [1851-minimum-interval-to-include-each-query](https://github.com/Praveshvermaa/DSA-Documentation/tree/master/1851-minimum-interval-to-include-each-query) |
 <!---LeetCode Topics End-->
