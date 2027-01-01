@@ -4,10 +4,9 @@ class Solution {
         for (int i = 0; i < num.length; i++) {
             arr[i + 1] = arr[i] + num[i];
         }
-        long close = mergesort(arr, 0, num.length, goal, k);
-
         long total = (long) num.length * (num.length + 1) / 2;
-
+        if(k==0) return total;
+        long close = mergesort(arr, 0, num.length, goal, k);
         return total - close;
         //return mergesort(arr,0,num.length,goal,k);
     }
@@ -24,8 +23,6 @@ class Solution {
         for (int l = b; l <= m; l++) {
             long lower = num[l] + goal - k;
             long upper = num[l] + goal + k;
-             if (lower >= upper)
-                continue;
 
             while (x <= e && num[x] <= lower) {
                 x++;
